@@ -1,0 +1,19 @@
+﻿  25L-0924-project .cpp
+C:\Users\hajra\source\repos\oop Project\oop Project\25L-0924-project .cpp(1135,13): error C3861: 'demonstrateStorageTemplate': identifier not found
+  admin.cpp
+  appointment.cpp
+C:\Users\hajra\source\repos\oop Project\oop Project\appointment.cpp(21,15): warning C4305: '=': truncation from 'int' to 'char'
+C:\Users\hajra\source\repos\oop Project\oop Project\appointment.cpp(21,15): warning C4309: '=': truncation of constant value
+C:\Users\hajra\source\repos\oop Project\oop Project\appointment.cpp(22,17): warning C4305: '=': truncation from 'int' to 'char'
+C:\Users\hajra\source\repos\oop Project\oop Project\appointment.cpp(22,17): warning C4309: '=': truncation of constant value
+C:\Users\hajra\source\repos\oop Project\oop Project\appointment.cpp(23,15): warning C4305: '=': truncation from 'int' to 'char'
+C:\Users\hajra\source\repos\oop Project\oop Project\appointment.cpp(23,15): warning C4309: '=': truncation of constant value
+  bill.cpp
+  doctor.cpp
+  doctor.h
+  FileHandler.cpp
+  FileHandler.h
+  patient.cpp
+  person.cpp
+  prescription.cpp
+  validator.cpp

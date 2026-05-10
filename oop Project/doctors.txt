@@ -1,0 +1,3 @@
+1,Dr. hajra,Cardiology,03111234567,doc123,1500
+2,Dr. aleena,Dermatology,03221234567,doc456,1200
+3,maryum,gen physician,03004213043,doc789,250
